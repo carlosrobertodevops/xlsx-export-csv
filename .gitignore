@@ -1,0 +1,4 @@
+.venv/
+export_csv
+python-version
+*.xlsx
